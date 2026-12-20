@@ -10,65 +10,74 @@
 
 <img width="100%" src="assets/crimson/focus.svg" alt="Current focus">
 
-- **VLSI** · CMOS circuits and 6T SRAM
-- **Devices** · SKY130 transistor characterization
-- **Digital design** · Verilog and logic gates
-- **Embedded systems** · Arduino, ESP32 and Raspberry Pi
+**I want to know where every picosecond goes.**
 
-<img width="100%" src="assets/crimson/languages.svg" alt="Languages">
-<img width="100%" src="assets/crimson/stack.svg" alt="Python, C, Verilog, HTML, CSS, JavaScript, SQL and Tcl">
+I’m studying CMOS delay, leakage and 6T SRAM stability in SKY130. My next challenge is to predict what changes when a schematic becomes a layout.
 
-<img width="100%" src="assets/crimson/tools.svg" alt="Design tools and IDEs">
-<img width="100%" src="assets/crimson/eda.svg" alt="Xschem, ngspice, LTspice, Magic, KLayout, Netgen, Yosys, OpenLane, VS Code, GitHub, Arduino, Scilab, PyCharm, Jupyter, SolidWorks and EEZ Studio">
+<img src="assets/crimson/languages.svg" width="100%" alt="Languages">
+<img src="assets/crimson/stack.svg" width="100%" alt="Python, C, C++ and Tcl">
 
-<img width="100%" src="assets/crimson/trophies.svg" alt="GitHub trophies">
-<a href="https://github-profile-trophy.vercel.app/?username=lshariprasad&amp;theme=radical&amp;no-frame=true"><img width="100%" src="assets/crimson/wins.svg" alt="5× Hackathon Winner · Open GitHub trophies"></a>
+<img src="assets/crimson/tools.svg" width="100%" alt="VLSI design tools">
+<img src="assets/crimson/eda.svg" width="100%" alt="Xschem, ngspice, LTspice, Magic, KLayout, Netgen, Yosys, OpenROAD, OpenLane, Verilator, GTKWave and MATLAB">
 
-<a href="https://github.com/lshariprasad?tab=repositories"><img width="100%" src="assets/crimson/summary.svg" alt="GitHub profile summary"></a>
+<img src="assets/crimson/trophies.svg" width="100%" alt="GitHub achievements">
 
-<a href="https://github.com/lshariprasad/1_Xschem"><img width="100%" src="assets/crimson/lab.svg" alt="Explore 7 Xschem experiments with 14 schematics and 23 screenshots. RC input in red and output in white."></a>
+<p align="center">
+<img width="30%" src="assets/crimson/starstruck-bronze.png" alt="Starstruck ×2">
+<img width="30%" src="assets/crimson/yolo-default.png" alt="YOLO">
+<img width="30%" src="assets/crimson/quickdraw-default.png" alt="Quickdraw">
+<br>
+<strong>Starstruck ×2 · YOLO · Quickdraw</strong>
+</p>
 
-<a href="https://github.com/lshariprasad/1_Xschem/tree/main/07_CMOS_Inverter"><img width="100%" src="assets/crimson/inverter.svg" alt="Doubling PMOS width from 1 to 2 µm reduced simulated low-to-high delay from 85.8 to 57.7 ps at 1.8 V and 10 fF."></a>
+<img src="assets/crimson/wins.svg" width="100%" alt="32 hackathons entered, 5 wins">
 
-<details>
-<summary>Profile statistics and languages</summary>
-
-[Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lshariprasad&theme=radical) · [Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lshariprasad&theme=radical) · [Languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lshariprasad&theme=radical)
-
-</details>
+**The deadline ends the hackathon.** I still ask myself, *what would I rebuild with one more day?*
 
 </td>
 <td width="52%" valign="top">
 
-<a href="https://github.com/lshariprasad/1_Xschem"><img width="100%" src="assets/crimson/signal.svg" alt="Can I predict the waveform before I run the simulation?"></a>
+<img src="assets/crimson/activity.svg" width="100%" alt="Contribution activity">
+<img src="assets/crimson/history.svg" width="100%" alt="December 1–20, 2026 · 16 commits across four selected public engineering repositories">
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=lshariprasad&amp;color=bd001f&amp;style=for-the-badge&amp;label=Profile+Views" alt="Profile views">
-</p>
+<img src="assets/crimson/leetcode.svg" width="100%" alt="LeetCode">
+<img src="assets/crimson/code.svg" width="100%" alt="ls_hariprasad · December 2026 · 253 solved, 123 easy, 92 medium, 38 hard. Best streak 103 days. Rating 1,480. Four badges.">
 
-<a href="https://github.com/lshariprasad"><img width="100%" src="assets/crimson/activity.svg" alt="Contribution activity"></a>
+<img src="assets/crimson/principles.svg" width="100%" alt="My design principles">
 
-<a href="https://github.com/lshariprasad"><img src="https://github-readme-activity-graph.vercel.app/graph?username=lshariprasad&amp;bg_color=0e090b&amp;color=ff6873&amp;line=ff1539&amp;point=ffffff&amp;area=true&amp;area_color=b80020&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Open GitHub contribution activity"></a>
+**I sketch the waveform first.** If the simulator surprises me, I follow the discrepancy back to the circuit.
 
-<a href="https://github.com/lshariprasad"><img src="https://streak-stats.demolab.com/?user=lshariprasad&amp;background=0E090B&amp;ring=FF1634&amp;fire=FF3333&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FF5361&amp;sideLabels=FFB4B9&amp;dates=FFB4B9&amp;hide_border=true&amp;stroke=7F0E20" width="100%" alt="GitHub contribution streak"></a>
+**I measure the cost of every gain.** A faster rising edge can hide a slower falling edge.
 
-<a href="https://leetcard.jacoblin.cool/ls_hariprasad?theme=dark&amp;ext=heatmap"><img width="100%" src="assets/crimson/leetcode.svg" alt="LeetCode"></a>
-<a href="https://leetcode.com/u/ls_hariprasad/"><img width="100%" src="assets/crimson/code.svg" alt="ls_hariprasad · Python solutions"></a>
+**I leave the evidence.** The schematic, the stimulus and the raw results belong together.
 
-<a href="https://raw.githubusercontent.com/lshariprasad/lshariprasad/output/github-contribution-grid-snake-dark.svg"><img width="100%" src="assets/crimson/snake.svg" alt="Animated contribution snapshot · Open the latest contribution snake"></a>
+</td>
+</tr>
+</table>
 
-<img width="100%" src="assets/crimson/principles.svg" alt="Core principles">
 
-- Predict the response before running SPICE.
-- Change one parameter at a time.
-- Measure both edges of a transition.
-- Share the circuit so others can repeat the test.
+<img src="assets/crimson/summary.svg" width="100%" alt="Inside my Xschem lab">
 
-**What the waveform taught me**
+**7 experiments · 14 schematics · 23 original captures**   ·   [Explore the experiments](https://github.com/lshariprasad/1_Xschem)
 
-Doubling the PMOS width cut the low-to-high delay by **28.1 ps**. The opposite edge took **1.9 ps longer**. That second measurement changed how I think about sizing.
+<table width="100%">
+<tr>
+<td width="48%" valign="top">
 
-<a href="https://github.com/lshariprasad/VLSI_PREPATION"><img width="112" src="assets/crimson/sram.svg" alt="6T SRAM"></a> <a href="https://github.com/lshariprasad/gnuradio-ci-prototype"><img width="145" src="assets/crimson/radio.svg" alt="GNU Radio CI"></a> <a href="https://github.com/lshariprasad/PRODUCT"><img width="92" src="assets/crimson/esp.svg" alt="ESP32"></a>
+**05 / SKY130 NMOS**
+
+<img src="assets/crimson/output.png" width="100%" alt="Original Xschem drain-current curves at stepped gate voltages">
+
+At 1.8 V drain bias, sweeping the gate from 0 to 1.8 V took the drain current from **2.04 pA to 451.1 µA**.
+
+</td>
+<td width="52%" valign="top">
+
+**07 / CMOS inverter**
+
+<img src="assets/crimson/inverter-transient.png" width="100%" alt="Original Xschem inverter with input offset by 2.2 V for display and simulated output">
+
+Doubling the PMOS width cut rising delay by **28.1 ps** and added **1.9 ps** to falling delay at 10 fF.
 
 </td>
 </tr>
@@ -83,7 +92,5 @@ Doubling the PMOS width cut the low-to-high delay by **28.1 ps**. The opposite e
 **Saveetha School of Engineering (SIMATS)** · Chennai, India
 
 <img width="100%" src="assets/crimson/footer.svg" alt="My mind still refuses to settle.">
-
-If a circuit helped you, a star on its repository tells me which experiment to expand next.
 
 </div>
