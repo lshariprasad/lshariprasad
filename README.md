@@ -7,10 +7,10 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/bench.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw • LeetCode 100 Days, 50 Days and February Challenge • 7 experiments and 14 schematics">
+<img width="100%" src="assets/crimson/vlsi-skills.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw • LeetCode 100 Days, 50 Days and February Challenge • VLSI skills • DC, AC and transient analysis • NMOS threshold voltage extraction • Transconductance and output resistance • CMOS delay measurement • 6T SRAM read simulation">
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/record.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • 123 easy, 92 medium and 38 hard">
+<img width="100%" src="assets/crimson/leetcode-calendar.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • 123 easy, 92 medium and 38 hard">
 
 <img width="100%" src="assets/crimson/snake.svg" alt="Animated GitHub contribution snake • November 2025 snapshot">
 
