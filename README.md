@@ -7,15 +7,17 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/bench.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw">
+<img width="100%" src="assets/crimson/bench.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw • LeetCode 100 Days, 50 Days and February Challenge • 7 experiments and 14 schematics">
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/record.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • Design principles">
+<img width="100%" src="assets/crimson/record.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • 123 easy, 92 medium and 38 hard">
+
+<img width="100%" src="assets/crimson/snake.svg" alt="Animated GitHub contribution snake • November 2025 snapshot">
+
+<img width="100%" src="assets/crimson/principles.svg" alt="Core principles • Consistency • Discipline • Execution • Results">
 </td>
 </tr>
 </table>
-
-<img width="100%" src="assets/crimson/snake.svg" alt="Animated GitHub contribution snake • November 2025 snapshot">
 
 <div align="center">
 
