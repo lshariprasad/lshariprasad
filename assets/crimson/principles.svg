@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 58" width="500" height="58">
+<defs>
+<linearGradient id="g"><stop stop-color="#650018"/><stop offset=".55" stop-color="#ff102a"/><stop offset="1" stop-color="#ff5544"/></linearGradient>
+<radialGradient id="r"><stop stop-color="#af001a"/><stop offset="1" stop-color="#140508" stop-opacity="0"/></radialGradient>
+<style>text{font-family:Arial,Helvetica,sans-serif}.m{font-family:'DejaVu Sans Mono',monospace}@media(prefers-reduced-motion:no-preference){.pulse{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-1300}}}</style>
+</defs><rect width="100%" height="100%" rx="15" fill="#0e090b"/><rect x="0" y="0" width="6" height="58" fill="#ec1430" rx="0"/><text x="23" y="38" font-size="25" fill="#fff6f6" font-weight="700" class="" letter-spacing="0" text-anchor="start">Core principles</text><path d="M388 30h21l7 -10 8 23 10 -32 9 19h38" fill="none" stroke="#ff334a" stroke-width="2.5" /></svg>

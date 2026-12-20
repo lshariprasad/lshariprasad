@@ -1,110 +1,74 @@
-
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=HARI%20PRASAD%20L%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B%20.%20E%20.%20EEE%20%7C%20SIMATS%20%7C%205x%20Hackathon%20Winner&descAlignY=52&descSize=18&descColor=fff"/>
+<img width="100%" src="assets/crimson/header.svg" alt="Hari Prasad L S · B.E. EEE at SIMATS · 5× Hackathon Winner · VLSI and analog circuit design">
 
 </div>
 
-<table width="100%" cellspacing="0" cellpadding="0">
+<table width="100%">
 <tr>
-
-<!-- LEFT PANEL -->
 <td width="48%" valign="top">
 
-### 🎯 Current Focus
-- VLSI Design & SRAM Circuit Analysis
-- Embedded Systems & Microcontroller Development
-- Verilog, CMOS & Digital Electronics
-- Arduino, ESP32 & Raspberry Pi Hardware Projects
+<img width="100%" src="assets/crimson/focus.svg" alt="Current focus">
 
-### 🛠 Tech Languages Use :
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
-<img src="https://img.icons8.com/?size=100&id=40670&format=png&color=FFFFFF" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
-</p>
+- **VLSI** · CMOS circuits and 6T SRAM
+- **Devices** · SKY130 transistor characterization
+- **Digital design** · Verilog and logic gates
+- **Embedded systems** · Arduino, ESP32 and Raspberry Pi
 
-### 🧰 IDEs & Tools Use :
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
-<img src="https://img.icons8.com/?size=100&id=2xFS7aynbwiR&format=png&color=12B886" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="40"/>
-<img src="https://www.svgrepo.com/show/374065/scilab.svg" width="40"/>
-<img src="https://cdn.worldvectorlogo.com/logos/solidworks.svg" width="40"/>
-<img src="https://img.shields.io/badge/EEZ_Studio-EDA-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/LTspice-EDA-red?style=flat-square"/>
-</p>
+<img width="100%" src="assets/crimson/languages.svg" alt="Languages">
+<img width="100%" src="assets/crimson/stack.svg" alt="Python, C, Verilog, HTML, CSS, JavaScript, SQL and Tcl">
 
-### 🏆 GitHub Trophies
-<img src="https://github-profile-trophy.vercel.app/?username=lshariprasad&theme=dracula&no-frame=true&row=2&column=6" width="100%"/>
+<img width="100%" src="assets/crimson/tools.svg" alt="Design tools and IDEs">
+<img width="100%" src="assets/crimson/eda.svg" alt="Xschem, ngspice, LTspice, Magic, KLayout, Netgen, Yosys, OpenLane, VS Code, GitHub, Arduino, Scilab, PyCharm, Jupyter, SolidWorks and EEZ Studio">
 
-### 📊 GitHub Profile Summary
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lshariprasad&theme=github_dark" width="80%" />
+<img width="100%" src="assets/crimson/trophies.svg" alt="GitHub trophies">
+<a href="https://github-profile-trophy.vercel.app/?username=lshariprasad&amp;theme=radical&amp;no-frame=true"><img width="100%" src="assets/crimson/wins.svg" alt="5× Hackathon Winner · Open GitHub trophies"></a>
 
-<table width="95%">
-<tr>
-<td width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lshariprasad&theme=github_dark" width="80%" />
-</td>
-</tr>
-</table>
+<a href="https://github.com/lshariprasad?tab=repositories"><img width="100%" src="assets/crimson/summary.svg" alt="GitHub profile summary"></a>
 
-<table width="95%">
-<tr>
-<td width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lshariprasad&theme=github_dark" width="80%" />
-</td>
-</tr>
-</table>
+<a href="https://github.com/lshariprasad/1_Xschem"><img width="100%" src="assets/crimson/lab.svg" alt="Explore 7 Xschem experiments with 14 schematics and 23 screenshots. RC input in red and output in white."></a>
+
+<a href="https://github.com/lshariprasad/1_Xschem/tree/main/07_CMOS_Inverter"><img width="100%" src="assets/crimson/inverter.svg" alt="Doubling PMOS width from 1 to 2 µm reduced simulated low-to-high delay from 85.8 to 57.7 ps at 1.8 V and 10 fF."></a>
+
+<details>
+<summary>Profile statistics and languages</summary>
+
+[Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lshariprasad&theme=radical) · [Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lshariprasad&theme=radical) · [Languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lshariprasad&theme=radical)
+
+</details>
 
 </td>
-
-<!-- RIGHT PANEL -->
 <td width="52%" valign="top">
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=2600&pause=900&color=FFD700&center=true&vCenter=true&width=420&lines=VLSI+Design+%26+Circuit+Analysis;Embedded+Systems+%26+Electronics;Building+Real+Hardware+Systems" />
-</p>
-
-<!-- Profile Views Counter -->
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=lshariprasad&color=FFD700&style=for-the-badge&label=Profile+Views" />
-</p>
+<a href="https://github.com/lshariprasad/1_Xschem"><img width="100%" src="assets/crimson/signal.svg" alt="Can I predict the waveform before I run the simulation?"></a>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lshariprasad&bg_color=000000&color=FFD700&line=FFD700&point=C0C0C0&area=true&hide_border=true" width="95%"/>
+<img src="https://komarev.com/ghpvc/?username=lshariprasad&amp;color=bd001f&amp;style=for-the-badge&amp;label=Profile+Views" alt="Profile views">
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=lshariprasad&theme=highcontrast&hide_border=true" width="90%"/>
-</p>
+<a href="https://github.com/lshariprasad"><img width="100%" src="assets/crimson/activity.svg" alt="Contribution activity"></a>
 
-### 📜 LeetCode
-- 🔗 [View My LeetCode Profile](https://leetcode.com/u/ls_hariprasad/)
-- 💻 Languages Used: Python
+<a href="https://github.com/lshariprasad"><img src="https://github-readme-activity-graph.vercel.app/graph?username=lshariprasad&amp;bg_color=0e090b&amp;color=ff6873&amp;line=ff1539&amp;point=ffffff&amp;area=true&amp;area_color=b80020&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Open GitHub contribution activity"></a>
 
-<p>
-<img src="https://leetcard.jacoblin.cool/ls_hariprasad?theme=dark&font=Marcellus&ext=heatmap" width="90%" />
-</p>
+<a href="https://github.com/lshariprasad"><img src="https://streak-stats.demolab.com/?user=lshariprasad&amp;background=0E090B&amp;ring=FF1634&amp;fire=FF3333&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FF5361&amp;sideLabels=FFB4B9&amp;dates=FFB4B9&amp;hide_border=true&amp;stroke=7F0E20" width="100%" alt="GitHub contribution streak"></a>
 
-<!-- GitHub Contribution Snake -->
-<p align="center">
-<img src="https://raw.githubusercontent.com/lshariprasad/lshariprasad/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Hari Prasad GitHub Contribution Snake"/>
-</p>
+<a href="https://leetcard.jacoblin.cool/ls_hariprasad?theme=dark&amp;ext=heatmap"><img width="100%" src="assets/crimson/leetcode.svg" alt="LeetCode"></a>
+<a href="https://leetcode.com/u/ls_hariprasad/"><img width="100%" src="assets/crimson/code.svg" alt="ls_hariprasad · Python solutions"></a>
 
-### 🧠 Core Principles
-- 🔁 Consistency over perfection
-- 🧱 Discipline over motivation
-- ⚙️ Execution over noise
-- 🏆 Results over words
+<a href="https://raw.githubusercontent.com/lshariprasad/lshariprasad/output/github-contribution-grid-snake-dark.svg"><img width="100%" src="assets/crimson/snake.svg" alt="Animated contribution snapshot · Open the latest contribution snake"></a>
+
+<img width="100%" src="assets/crimson/principles.svg" alt="Core principles">
+
+- Predict the response before running SPICE.
+- Change one parameter at a time.
+- Measure both edges of a transition.
+- Share the circuit so others can repeat the test.
+
+**What the waveform taught me**
+
+Doubling the PMOS width cut the low-to-high delay by **28.1 ps**. The opposite edge took **1.9 ps longer**. That second measurement changed how I think about sizing.
+
+<a href="https://github.com/lshariprasad/VLSI_PREPATION"><img width="112" src="assets/crimson/sram.svg" alt="6T SRAM"></a> <a href="https://github.com/lshariprasad/gnuradio-ci-prototype"><img width="145" src="assets/crimson/radio.svg" alt="GNU Radio CI"></a> <a href="https://github.com/lshariprasad/PRODUCT"><img width="92" src="assets/crimson/esp.svg" alt="ESP32"></a>
 
 </td>
 </tr>
@@ -112,47 +76,14 @@
 
 <div align="center">
 
-### 🌐 Connect With Me
+<img width="100%" src="assets/crimson/connect.svg" alt="Connect with me">
 
-<p>
-<a href="https://github.com/lshariprasad">
-<img src="https://img.shields.io/badge/GitHub-lshariprasad-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/lshariprasad1410">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:06hariumaraja@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://orcid.org/0009-0007-3749-5632">
-<img src="https://img.shields.io/badge/ORCID-Research-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/lshariprasad"><img width="96" src="assets/crimson/link0.svg" alt="GitHub"></a> <a href="https://www.linkedin.com/in/lshariprasad1410/"><img width="110" src="assets/crimson/link1.svg" alt="LinkedIn"></a> <a href="mailto:06hariumaraja@gmail.com"><img width="86" src="assets/crimson/link2.svg" alt="Email"></a> <a href="https://orcid.org/0009-0007-3749-5632"><img width="92" src="assets/crimson/link3.svg" alt="ORCID"></a> <a href="https://leetcode.com/u/ls_hariprasad/"><img width="110" src="assets/crimson/link4.svg" alt="LeetCode"></a> <a href="https://www.hackerrank.com/profile/lshariprasad1410"><img width="132" src="assets/crimson/link5.svg" alt="HackerRank"></a> <a href="https://gitlab.com/lshariprasad1410"><img width="90" src="assets/crimson/link6.svg" alt="GitLab"></a>
 
-<p>
-<a href="https://github.com/lshariprasad?tab=followers">1.8k Followers</a> •
-<a href="https://github.com/lshariprasad?tab=following">5.1k Following</a> •
-<a href="https://leetcode.com/u/ls_hariprasad/">LeetCode</a> •
-<a href="https://www.hackerrank.com/profile/lshariprasad1410">HackerRank</a> •
-<a href="https://gitlab.com/lshariprasad1410">GitLab</a>
-</p>
+**Saveetha School of Engineering (SIMATS)** · Chennai, India
 
-<p>
-🎓 Saveetha School of Engineering (SIMATS)<br/>
-📍 First Floor, 6C, CTA Garden, 1st Ave, Mangadu, Tamil Nadu 600122<br/>
-📧 <a href="mailto:06hariumaraja@gmail.com">06hariumaraja@gmail.com</a><br/>
-🔬 <a href="https://orcid.org/0009-0007-3749-5632">ORCID Research Profile</a>
-</p>
+<img width="100%" src="assets/crimson/footer.svg" alt="My mind still refuses to settle.">
 
-<!-- Animated Footer -->
-<p style="text-align:center; font-size:18px; font-style:italic;">
-🧘 “Every sleepless night is an investment in a future others won’t reach.” — HARI PRASAD L S
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
-
-<p style="text-align:center; font-weight:bold; font-size:16px;">
-⭐ If you like what I do, consider giving my repos a star! ⭐
-</p>
+If a circuit helped you, a star on its repository tells me which experiment to expand next.
 
 </div>
