@@ -7,14 +7,14 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/vlsi-skills.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw • LeetCode 100 Days, 50 Days and February Challenge • VLSI skills • DC, AC and transient analysis • NMOS threshold voltage extraction • Transconductance and output resistance • CMOS delay measurement • 6T SRAM read simulation">
+<img width="100%" src="https://raw.githubusercontent.com/lshariprasad/lshariprasad/27d2deae9c358753d0c88db7ac15e2f01fb585be/assets/crimson/vlsi-skills.svg" alt="Current focus • CMOS timing • Leakage • 6T SRAM stability • RTL to layout. Python, C, C++ and Tcl with VLSI tools. GitHub trophies • Starstruck ×2 • YOLO • Quickdraw • LeetCode 100 Days, 50 Days and February Challenge • VLSI skills • DC, AC and transient analysis • NMOS threshold voltage extraction • Transconductance and output resistance • CMOS delay measurement • 6T SRAM read simulation">
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/crimson/leetcode-calendar.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • 123 easy, 92 medium and 38 hard">
+<img width="100%" src="https://raw.githubusercontent.com/lshariprasad/lshariprasad/27d2deae9c358753d0c88db7ac15e2f01fb585be/assets/crimson/leetcode-calendar.svg" alt="December 2026 snapshot • 16 commits across four projects • LeetCode 253 solved • 206 active days • 103-day best streak • 123 easy, 92 medium and 38 hard">
 
 <img width="100%" src="assets/crimson/snake.svg" alt="Animated GitHub contribution snake • November 2025 snapshot">
 
-<img width="100%" src="assets/crimson/principles.svg" alt="Core principles • Consistency • Discipline • Execution • Results">
+<img width="100%" src="https://raw.githubusercontent.com/lshariprasad/lshariprasad/27d2deae9c358753d0c88db7ac15e2f01fb585be/assets/crimson/principles.svg" alt="Core principles • Consistency • Discipline • Execution • Results">
 </td>
 </tr>
 </table>
